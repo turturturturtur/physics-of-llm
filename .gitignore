@@ -1,0 +1,95 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+conda-env/
+
+# Logs and runtime outputs
+*.log
+logs/
+run/
+runs/
+wandb/
+tensorboard/
+events.out.tfevents*
+
+# Project runtime artifacts
+workspace/
+megatron_output/
+models
+llm_alter/
+tmp/
+temp/
+.cache/
+.triton/
+
+# Data artifacts
+data/
+*.jsonl.tmp
+*.jsonl.bak
+*.npy
+*.npz
+*.arrow
+*.parquet
+*.feather
+
+# Model weights / checkpoints
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+checkpoint-*/
+ckpt-*/
+hf-*/
+snapshot-*/
+iter_*/
+latest_checkpointed_iteration.txt
+
+# Archives and large transfer bundles
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
+*.zst
+
+# Local binaries
+dlc
+
+# Vendored dependency snapshots.
+# Restore these from internal artifacts when running the full offline stack.
+ms-swift/
+third_party/
+_xtuner/
+eval/transformers/
+
+# Internal run/debug records
+debug/
+develop/
+experiments/
